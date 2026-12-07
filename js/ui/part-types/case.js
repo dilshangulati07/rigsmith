@@ -1,5 +1,5 @@
-import { unit } from '../dom.js?v=4fbe99bdc0';
-import { gpuClearance } from '../../compat/util.js?v=4fbe99bdc0';
+import { unit } from '../dom.js?v=f080755d44';
+import { gpuClearance } from '../../compat/util.js?v=f080755d44';
 
 const TYPE = { 'full-tower': 'Full tower', 'mid-tower': 'Mid tower', matx: 'mATX', itx: 'ITX' };
 const rads = (list) => (list ? list.map((r) => `${r.position} ${r.sizesMM ? r.sizesMM.join('/') : `up to ${r.maxMM}`}`).join(', ') : null);

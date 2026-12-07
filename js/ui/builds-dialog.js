@@ -1,8 +1,8 @@
 // Saved builds dialog: save the current build under a name; load, rename, duplicate, delete.
-import { priceBuild, formatTHB } from '../pricing.js?v=4fbe99bdc0';
-import { BuildStore } from '../state.js?v=4fbe99bdc0';
-import { allParts } from '../compat/util.js?v=4fbe99bdc0';
-import { html, render } from './dom.js?v=4fbe99bdc0';
+import { priceBuild, formatTHB } from '../pricing.js?v=f080755d44';
+import { BuildStore } from '../state.js?v=f080755d44';
+import { allParts } from '../compat/util.js?v=f080755d44';
+import { html, render } from './dom.js?v=f080755d44';
 
 const ARM_MS = 4000; // a destructive button stays armed this long after the first click
 

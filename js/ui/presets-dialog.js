@@ -1,11 +1,11 @@
 // Builder: the Presets dialog. Cards from preset-cards.js; "Open in builder" applies the
 // preset, "Watch it build" applies it and plays the Auto-build cinematic. Replacing unsaved
 // parts asks twice, like loading a saved build.
-import { loadPresets, presetBuild } from '../presets.js?v=4fbe99bdc0';
-import { allParts } from '../compat/util.js?v=4fbe99bdc0';
-import { html, render } from './dom.js?v=4fbe99bdc0';
-import { renderPresetCards, presetCompareUrl } from './preset-cards.js?v=4fbe99bdc0';
-import { track } from '../track.js?v=4fbe99bdc0';
+import { loadPresets, presetBuild } from '../presets.js?v=f080755d44';
+import { allParts } from '../compat/util.js?v=f080755d44';
+import { html, render } from './dom.js?v=f080755d44';
+import { renderPresetCards, presetCompareUrl } from './preset-cards.js?v=f080755d44';
+import { track } from '../track.js?v=f080755d44';
 
 const ARM_MS = 4000;
 

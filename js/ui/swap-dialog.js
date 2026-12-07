@@ -1,13 +1,13 @@
 // compare.html: "Swap this part". Lists the catalogue for one category with what each choice
 // would change in that column: reference price, the two workloads that move most, power,
 // and new compatibility errors. Choosing one updates the column (and the table) live.
-import { getCategory } from '../categories.js?v=4fbe99bdc0';
-import { checkBuild, estimateDraw } from '../compat.js?v=4fbe99bdc0';
-import { INCOMPLETE_RULES } from '../compat/essentials.js?v=4fbe99bdc0';
-import { priceBuild, formatTHB, PRICE_NOTE } from '../pricing.js?v=4fbe99bdc0';
-import { estimatePerformance, WORKLOADS } from '../perf.js?v=4fbe99bdc0';
-import { partType } from './part-types/index.js?v=4fbe99bdc0';
-import { html, render, num, debounce } from './dom.js?v=4fbe99bdc0';
+import { getCategory } from '../categories.js?v=f080755d44';
+import { checkBuild, estimateDraw } from '../compat.js?v=f080755d44';
+import { INCOMPLETE_RULES } from '../compat/essentials.js?v=f080755d44';
+import { priceBuild, formatTHB, PRICE_NOTE } from '../pricing.js?v=f080755d44';
+import { estimatePerformance, WORKLOADS } from '../perf.js?v=f080755d44';
+import { partType } from './part-types/index.js?v=f080755d44';
+import { html, render, num, debounce } from './dom.js?v=f080755d44';
 
 const sign = (n, fmt = String) => (n > 0 ? `+${fmt(n)}` : n < 0 ? `−${fmt(-n)}` : '±0');
 

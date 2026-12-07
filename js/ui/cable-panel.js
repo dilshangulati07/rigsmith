@@ -5,12 +5,12 @@
 // score from js/scene/cable-route.js, the 3D cables from js/scene/cables.js; the cables
 // themselves live in js/state.js (assemblyProgress), so undo/redo and saving cover them.
 import * as THREE from 'three';
-import { planCables, CABLE_GROUPS, endsOf, powerReady } from '../scene/cable-plan.js?v=4fbe99bdc0';
-import { routeContext, routeOf, autoRoute, checkCable, scoreCables, waypointsOf, clampToCase, routeEnds } from '../scene/cable-route.js?v=4fbe99bdc0';
-import { createCables } from '../scene/cables.js?v=4fbe99bdc0';
-import { CABLE_STYLES } from '../state.js?v=4fbe99bdc0';
-import { CONFIG } from '../config.js?v=4fbe99bdc0';
-import { html, render } from './dom.js?v=4fbe99bdc0';
+import { planCables, CABLE_GROUPS, endsOf, powerReady } from '../scene/cable-plan.js?v=f080755d44';
+import { routeContext, routeOf, autoRoute, checkCable, scoreCables, waypointsOf, clampToCase, routeEnds } from '../scene/cable-route.js?v=f080755d44';
+import { createCables } from '../scene/cables.js?v=f080755d44';
+import { CABLE_STYLES } from '../state.js?v=f080755d44';
+import { CONFIG } from '../config.js?v=f080755d44';
+import { html, render } from './dom.js?v=f080755d44';
 
 const STYLE_LABEL = { black: 'Stock black', white: 'White', custom: 'Custom colour', sleeved: 'Sleeved' };
 const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'build';

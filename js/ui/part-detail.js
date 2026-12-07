@@ -1,11 +1,11 @@
 // Part detail drawer: full spec table, how the part fits the current build, links.
-import { getCategory } from '../categories.js?v=4fbe99bdc0';
-import { isPartCompatible } from '../compat.js?v=4fbe99bdc0';
-import { unknownFields } from '../compat/util.js?v=4fbe99bdc0';
-import { formatTHB, PRICE_NOTE } from '../pricing.js?v=4fbe99bdc0';
-import { partType, commonSpecs } from './part-types/index.js?v=4fbe99bdc0';
-import { html, render, num } from './dom.js?v=4fbe99bdc0';
-import { priceHistory } from '../price-history.js?v=4fbe99bdc0';
+import { getCategory } from '../categories.js?v=f080755d44';
+import { isPartCompatible } from '../compat.js?v=f080755d44';
+import { unknownFields } from '../compat/util.js?v=f080755d44';
+import { formatTHB, PRICE_NOTE } from '../pricing.js?v=f080755d44';
+import { partType, commonSpecs } from './part-types/index.js?v=f080755d44';
+import { html, render, num } from './dom.js?v=f080755d44';
+import { priceHistory } from '../price-history.js?v=f080755d44';
 
 const LEVEL = { error: 'Error', warn: 'Warning', info: 'Note' };
 const dayLabel = (d) => new Date(`${d}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });

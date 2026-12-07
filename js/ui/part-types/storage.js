@@ -1,4 +1,4 @@
-import { capacity, num } from '../dom.js?v=4fbe99bdc0';
+import { capacity, num } from '../dom.js?v=f080755d44';
 
 const TYPE = { nvme: 'NVMe SSD', sata: 'SATA SSD', hdd: 'Hard drive' };
 

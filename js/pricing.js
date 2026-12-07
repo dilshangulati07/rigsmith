@@ -1,8 +1,8 @@
 // Build pricing from refPriceTHB. These are hand-entered reference prices, never live:
 // every result carries `note` and the UI must show it next to any price.
-import { CONFIG } from './config.js?v=4fbe99bdc0';
-import { CATEGORIES } from './categories.js?v=4fbe99bdc0';
-import { estimatePerformance, WORKLOADS } from './perf.js?v=4fbe99bdc0';
+import { CONFIG } from './config.js?v=f080755d44';
+import { CATEGORIES } from './categories.js?v=f080755d44';
+import { estimatePerformance, WORKLOADS } from './perf.js?v=f080755d44';
 
 export const PRICE_NOTE = CONFIG.priceNote; // 'Reference price, not live'
 

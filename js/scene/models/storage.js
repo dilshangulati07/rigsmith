@@ -3,10 +3,10 @@
 // product line (look: label colour and accent; 'm2-spreader' = a metal heat spreader over the chips).
 // Local axes: +X = long side, +Y = short side, +Z = label face. Origin = centre of the drive.
 import * as THREE from 'three';
-import { mat, finish } from '../materials.js?v=4fbe99bdc0';
-import { lookOf, COLOURS, isPale } from '../look.js?v=4fbe99bdc0';
-import { boxMM, instancedBoxes, labelTexture } from '../resources.js?v=4fbe99bdc0';
-import { DRIVE_DIMS } from '../layout.js?v=4fbe99bdc0';
+import { mat, finish } from '../materials.js?v=f080755d44';
+import { lookOf, COLOURS, isPale } from '../look.js?v=f080755d44';
+import { boxMM, instancedBoxes, labelTexture } from '../resources.js?v=f080755d44';
+import { DRIVE_DIMS } from '../layout.js?v=f080755d44';
 
 const capacity = (gb) => (gb >= 1000 ? `${Math.round(gb / 100) / 10} TB` : `${gb} GB`);
 

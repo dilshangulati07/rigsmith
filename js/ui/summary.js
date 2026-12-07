@@ -1,9 +1,9 @@
 // Right column: total price, power estimate, performance estimate, issues, verification.
-import { CATEGORIES, getCategory } from '../categories.js?v=4fbe99bdc0';
-import { estimateDraw, getVerification, summarize, PSU_HEADROOM } from '../compat.js?v=4fbe99bdc0';
-import { priceBuild, pricePerPerformance, formatTHB, PRICE_NOTE } from '../pricing.js?v=4fbe99bdc0';
-import { estimatePerformance, WORKLOADS, PERF_LABEL } from '../perf.js?v=4fbe99bdc0';
-import { html, render, num } from './dom.js?v=4fbe99bdc0';
+import { CATEGORIES, getCategory } from '../categories.js?v=f080755d44';
+import { estimateDraw, getVerification, summarize, PSU_HEADROOM } from '../compat.js?v=f080755d44';
+import { priceBuild, pricePerPerformance, formatTHB, PRICE_NOTE } from '../pricing.js?v=f080755d44';
+import { estimatePerformance, WORKLOADS, PERF_LABEL } from '../perf.js?v=f080755d44';
+import { html, render, num } from './dom.js?v=f080755d44';
 
 const GROUPS = [
   { level: 'error', title: 'Errors', note: 'These parts will not work together.' },

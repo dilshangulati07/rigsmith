@@ -1,15 +1,15 @@
 // gallery.html: builds visitors posted from the builder (Export → Post to the gallery) and
 // you approved in the admin dashboard. Each card is decoded from its share code against the
 // live catalogue, so prices, power and performance are always today's.
-import { loadCatalog } from './catalog.js?v=4fbe99bdc0';
-import { decodeBuild, buildFromIds, shareUrl, compareUrl } from './share.js?v=4fbe99bdc0';
-import { buildReport } from './build-report.js?v=4fbe99bdc0';
-import { WORKLOADS } from './perf.js?v=4fbe99bdc0';
-import { formatTHB, PRICE_NOTE } from './pricing.js?v=4fbe99bdc0';
-import { listPosts, likePost, hasLiked } from './gallery-api.js?v=4fbe99bdc0';
-import { html, render, num } from './ui/dom.js?v=4fbe99bdc0';
-import { fillThumb, thumbAlt } from './ui/build-thumb.js?v=4fbe99bdc0';
-import { track } from './track.js?v=4fbe99bdc0';
+import { loadCatalog } from './catalog.js?v=f080755d44';
+import { decodeBuild, buildFromIds, shareUrl, compareUrl } from './share.js?v=f080755d44';
+import { buildReport } from './build-report.js?v=f080755d44';
+import { WORKLOADS } from './perf.js?v=f080755d44';
+import { formatTHB, PRICE_NOTE } from './pricing.js?v=f080755d44';
+import { listPosts, likePost, hasLiked } from './gallery-api.js?v=f080755d44';
+import { html, render, num } from './ui/dom.js?v=f080755d44';
+import { fillThumb, thumbAlt } from './ui/build-thumb.js?v=f080755d44';
+import { track } from './track.js?v=f080755d44';
 
 const $ = (s) => document.querySelector(s);
 const SHOWN = ['gaming1440', 'gaming4k', 'video'];

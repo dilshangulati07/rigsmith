@@ -2,7 +2,7 @@
 export const CONFIG = Object.freeze({
   appName: 'Rigsmith',
   version: '0.1.0',
-  author: 'Dilshan',
+  author: 'Dilshan Gulati',
   threeRevision: '170',
   currency: 'THB',
   priceNote: 'Reference price, not live',

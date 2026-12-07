@@ -4,13 +4,13 @@
 // Builds render one at a time, in the viewer's colour theme, powered on with the lighting lit;
 // js/ui/build-thumb.js caches the images.
 import * as THREE from 'three';
-import { createViewer } from './renderer.js?v=4fbe99bdc0';
-import { createStage } from './stage.js?v=4fbe99bdc0';
-import { createBuildScene } from './build-scene.js?v=4fbe99bdc0';
-import { FOOT } from './layout.js?v=4fbe99bdc0';
-import { emptyBuild } from '../state.js?v=4fbe99bdc0';
-import { createEffects } from './effects.js?v=4fbe99bdc0';
-import { loadTheme } from './look.js?v=4fbe99bdc0';
+import { createViewer } from './renderer.js?v=f080755d44';
+import { createStage } from './stage.js?v=f080755d44';
+import { createBuildScene } from './build-scene.js?v=f080755d44';
+import { FOOT } from './layout.js?v=f080755d44';
+import { emptyBuild } from '../state.js?v=f080755d44';
+import { createEffects } from './effects.js?v=f080755d44';
+import { loadTheme } from './look.js?v=f080755d44';
 
 const VIEW_DIR = new THREE.Vector3(0.62, 0.32, 0.72).normalize(); // the viewer's 3/4 preset
 

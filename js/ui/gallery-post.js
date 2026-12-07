@@ -1,12 +1,12 @@
 // Builder: Export → Post to the gallery. Sends the build's share code with a name (and
 // optionally the poster's name and a note) to /api/gallery; it appears on gallery.html once
 // approved in the admin dashboard.
-import { encodeBuild } from '../share.js?v=4fbe99bdc0';
-import { allParts } from '../compat/util.js?v=4fbe99bdc0';
-import { checkBuild } from '../compat.js?v=4fbe99bdc0';
-import { postBuild } from '../gallery-api.js?v=4fbe99bdc0';
-import { track } from '../track.js?v=4fbe99bdc0';
-import { html, render } from './dom.js?v=4fbe99bdc0';
+import { encodeBuild } from '../share.js?v=f080755d44';
+import { allParts } from '../compat/util.js?v=f080755d44';
+import { checkBuild } from '../compat.js?v=f080755d44';
+import { postBuild } from '../gallery-api.js?v=f080755d44';
+import { track } from '../track.js?v=f080755d44';
+import { html, render } from './dom.js?v=f080755d44';
 
 const NEEDED = { cpu: 'a processor', motherboard: 'a motherboard', ram: 'memory', storage: 'storage', psu: 'a power supply', case: 'a case' };
 

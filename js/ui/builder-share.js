@@ -3,14 +3,14 @@
 //              [&play=1] on load. Unknown ids are reported and the rest loads. Unsaved work
 //              in progress is kept in Saved builds before a link replaces it.
 //   commands:  copy-link (L), csv, print, compare.
-import { assemblyProgress } from '../state.js?v=4fbe99bdc0';
-import { encodeBuild, decodeBuild, buildFromIds, missingMessage, shareUrl, compareUrl, readShareParams } from '../share.js?v=4fbe99bdc0';
-import { encodeHand, decodeHand, plansFor } from '../share-hand.js?v=4fbe99bdc0';
-import { loadPresets, findPreset, presetBuild } from '../presets.js?v=4fbe99bdc0';
-import { allParts } from '../compat/util.js?v=4fbe99bdc0';
-import { setPrintSheets, specSheet } from './spec-sheet.js?v=4fbe99bdc0';
-import { copyWithFeedback, downloadCSV, printBuilds, wireMenus } from './share-tools.js?v=4fbe99bdc0';
-import { track } from '../track.js?v=4fbe99bdc0';
+import { assemblyProgress } from '../state.js?v=f080755d44';
+import { encodeBuild, decodeBuild, buildFromIds, missingMessage, shareUrl, compareUrl, readShareParams } from '../share.js?v=f080755d44';
+import { encodeHand, decodeHand, plansFor } from '../share-hand.js?v=f080755d44';
+import { loadPresets, findPreset, presetBuild } from '../presets.js?v=f080755d44';
+import { allParts } from '../compat/util.js?v=f080755d44';
+import { setPrintSheets, specSheet } from './spec-sheet.js?v=f080755d44';
+import { copyWithFeedback, downloadCSV, printBuilds, wireMenus } from './share-tools.js?v=f080755d44';
+import { track } from '../track.js?v=f080755d44';
 
 const LINK_PARAMS = ['b', 'h', 'n', 'preset', 'play'];
 

@@ -1,7 +1,7 @@
 // Completeness rules: missing essential parts and a working display output.
 // Missing parts are 'warn' (the build is unfinished, not wrong).
-import { CATEGORIES } from '../categories.js?v=4fbe99bdc0';
-import { issue } from './util.js?v=4fbe99bdc0';
+import { CATEGORIES } from '../categories.js?v=f080755d44';
+import { issue } from './util.js?v=f080755d44';
 
 export const INCOMPLETE_RULES = new Set(['missing-part', 'display-output']);
 

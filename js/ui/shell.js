@@ -1,6 +1,6 @@
 // Renders the shared top bar and footer from CONFIG so every page stays in sync.
 // Usage: <header id="site-header" data-page="builder"></header> ... <footer id="site-footer"></footer>
-import { CONFIG } from '../config.js?v=4fbe99bdc0';
+import { CONFIG } from '../config.js?v=f080755d44';
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -88,7 +88,7 @@ function renderFooter(el) {
       </div>
       <div class="footer__base">
         <span>${esc(CONFIG.appName)} v${esc(CONFIG.version)}</span>
-        <span>© ${year} ${esc(CONFIG.author)}</span>
+        <span>© ${year} ${esc(CONFIG.author)}. All rights reserved.</span>
       </div>
     </div>`;
 }

@@ -4,11 +4,11 @@
 // quality levels draw (capacitors, mounting screws, connector pins, port inserts, SMD parts).
 // Board space as in board-layout.js: u across, v down, z out of the board.
 import * as THREE from 'three';
-import { mat } from '../materials.js?v=4fbe99bdc0';
-import { instancedBoxes, instanced, cylinderZ, detail } from '../resources.js?v=4fbe99bdc0';
-import { pcbCanvas, canvas, rng } from '../textures.js?v=4fbe99bdc0';
-import { STANDOFFS, BOARD_DIMS } from '../board-layout.js?v=4fbe99bdc0';
-import { silkNames } from '../cable-plan.js?v=4fbe99bdc0';
+import { mat } from '../materials.js?v=f080755d44';
+import { instancedBoxes, instanced, cylinderZ, detail } from '../resources.js?v=f080755d44';
+import { pcbCanvas, canvas, rng } from '../textures.js?v=f080755d44';
+import { STANDOFFS, BOARD_DIMS } from '../board-layout.js?v=f080755d44';
+import { silkNames } from '../cable-plan.js?v=f080755d44';
 
 const PX = 36; // texture pixels per cm
 const SILK = '#c5c9cf';

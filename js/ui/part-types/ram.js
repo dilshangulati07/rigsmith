@@ -1,4 +1,4 @@
-import { unit } from '../dom.js?v=4fbe99bdc0';
+import { unit } from '../dom.js?v=f080755d44';
 
 const kit = (p) => `${p.modules ?? p.kit.split('x')[0]} × ${p.moduleGB ?? p.kit.split('x')[1]} GB`;
 

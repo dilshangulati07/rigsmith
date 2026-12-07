@@ -8,12 +8,12 @@
 // Moving parts for the hands-on build (userData.mechanisms): the socket lever on its hinge and
 // the M.2 heatsink covers. The rear I/O plate is named "io-shield" (it goes in before the board).
 import * as THREE from 'three';
-import { mat, finish, diffuserMaterial } from '../materials.js?v=4fbe99bdc0';
-import { boxMM, instancedBoxes, cylinderZ, detail, textPlane } from '../resources.js?v=4fbe99bdc0';
-import { lookOf } from '../look.js?v=4fbe99bdc0';
-import { boardLayout } from '../board-layout.js?v=4fbe99bdc0';
-import { PCB } from '../layout.js?v=4fbe99bdc0';
-import { boardFace, addBoardDetail } from './board-detail.js?v=4fbe99bdc0';
+import { mat, finish, diffuserMaterial } from '../materials.js?v=f080755d44';
+import { boxMM, instancedBoxes, cylinderZ, detail, textPlane } from '../resources.js?v=f080755d44';
+import { lookOf } from '../look.js?v=f080755d44';
+import { boardLayout } from '../board-layout.js?v=f080755d44';
+import { PCB } from '../layout.js?v=f080755d44';
+import { boardFace, addBoardDetail } from './board-detail.js?v=f080755d44';
 
 // sink: heatsink colour. io: false = no cover over the rear ports (entry boards). small: low,
 // short heatsinks. strip: accent strip finish on the covers ('mirror' or a colour). text: the

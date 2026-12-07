@@ -7,13 +7,13 @@
 // (units[1]); the layout places the radiator in the case and build-scene draws the tubes.
 // Head local: origin = socket centre on the board, +X = board u (case front), +Y = up the board, +Z = out.
 import * as THREE from 'three';
-import { mat, finish, ledMaterial, diffuserMaterial, screenMaterial } from '../materials.js?v=4fbe99bdc0';
-import { boxMM, instancedBoxes, instanced, cylinderZ, detail, share } from '../resources.js?v=4fbe99bdc0';
-import { makeFan, fanLook } from '../fan-model.js?v=4fbe99bdc0';
-import { IHS_TOP } from './cpu.js?v=4fbe99bdc0';
-import { AIO_HEAD_H } from '../layout-board.js?v=4fbe99bdc0';
-import { radiatorSpec } from '../layout-fans.js?v=4fbe99bdc0';
-import { lookOf, isPale } from '../look.js?v=4fbe99bdc0';
+import { mat, finish, ledMaterial, diffuserMaterial, screenMaterial } from '../materials.js?v=f080755d44';
+import { boxMM, instancedBoxes, instanced, cylinderZ, detail, share } from '../resources.js?v=f080755d44';
+import { makeFan, fanLook } from '../fan-model.js?v=f080755d44';
+import { IHS_TOP } from './cpu.js?v=f080755d44';
+import { AIO_HEAD_H } from '../layout-board.js?v=f080755d44';
+import { radiatorSpec } from '../layout-fans.js?v=f080755d44';
+import { lookOf, isPale } from '../look.js?v=f080755d44';
 
 const DEFAULT_H = 15.5;
 

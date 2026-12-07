@@ -1,13 +1,13 @@
 // Printable one-page spec sheet for a build (shown only by css/print.css): parts with key
 // specs and reference prices, estimates, power, size, compatibility and verification, and
 // a QR code of the share link (drawn by js/qr.js; left out if it can't be drawn).
-import { CONFIG } from '../config.js?v=4fbe99bdc0';
-import { buildReport, partRows, WORKLOADS } from '../build-report.js?v=4fbe99bdc0';
-import { formatTHB, PRICE_NOTE } from '../pricing.js?v=4fbe99bdc0';
-import { PERF_LABEL } from '../perf.js?v=4fbe99bdc0';
-import { partType } from './part-types/index.js?v=4fbe99bdc0';
-import { qrSvg } from '../qr.js?v=4fbe99bdc0';
-import { html, raw, num } from './dom.js?v=4fbe99bdc0';
+import { CONFIG } from '../config.js?v=f080755d44';
+import { buildReport, partRows, WORKLOADS } from '../build-report.js?v=f080755d44';
+import { formatTHB, PRICE_NOTE } from '../pricing.js?v=f080755d44';
+import { PERF_LABEL } from '../perf.js?v=f080755d44';
+import { partType } from './part-types/index.js?v=f080755d44';
+import { qrSvg } from '../qr.js?v=f080755d44';
+import { html, raw, num } from './dom.js?v=f080755d44';
 
 const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
 

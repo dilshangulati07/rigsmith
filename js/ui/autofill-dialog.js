@@ -1,9 +1,9 @@
 // Auto-fill dialog: budget, use and size in; a checked build with reasons out.
-import { CATEGORIES } from '../categories.js?v=4fbe99bdc0';
-import { autoBuild, USES, SIZES } from '../autobuild.js?v=4fbe99bdc0';
-import { formatTHB, PRICE_NOTE } from '../pricing.js?v=4fbe99bdc0';
-import { html, render, num } from './dom.js?v=4fbe99bdc0';
-import { track } from '../track.js?v=4fbe99bdc0';
+import { CATEGORIES } from '../categories.js?v=f080755d44';
+import { autoBuild, USES, SIZES } from '../autobuild.js?v=f080755d44';
+import { formatTHB, PRICE_NOTE } from '../pricing.js?v=f080755d44';
+import { html, render, num } from './dom.js?v=f080755d44';
+import { track } from '../track.js?v=f080755d44';
 
 const PRESETS = [25000, 40000, 60000, 100000, 150000];
 const USE_NOTES = {
