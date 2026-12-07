@@ -1055,10 +1055,10 @@
       ],
       "igpu": false,
       "igpuName": null,
-      "coolerIncluded": true,
+      "coolerIncluded": false,
       "specSource": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-5-7500f.html",
       "specSourceType": "official",
-      "sku": "100-100000597MPK"
+      "sku": "100-000000597"
     },
     {
       "id": "amd-ryzen-5-7600",
